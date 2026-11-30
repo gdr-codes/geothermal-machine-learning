@@ -50,6 +50,10 @@ through the U.S. DOE Geothermal Data Repository at <https://gdr.openei.org/>. It
 redistributed here. The canonical analysis file is 2,684 samples across 11 U.S. states, after the
 cleaning described in the associated manuscripts.
 
+The notebooks were run from the author's local project folder. Paths that begin with
+`<PROJECT_ROOT>`, in the code and in the saved outputs, stand for that folder; point them at your
+own copy of the canonical file (`geothermal_canonical_v2_0_0.csv`) before re-running.
+
 ## Environment
 
 Python 3.12, scikit-learn 1.8.0, XGBoost 3.2.0. Results are insensitive to the scikit-learn
