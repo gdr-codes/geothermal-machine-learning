@@ -83,16 +83,16 @@ def models():
     return {
         "gradient_boosting": GradientBoostingRegressor(n_estimators=350, learning_rate=0.05,
                                                        max_depth=3, random_state=42),
-        "xgboost": XGBRegressor(n_estimators=800, learning_rate=0.03, max_depth=7,
-                                subsample=0.85, colsample_bytree=0.85,
+        "xgboost": XGBRegressor(n_estimators=450, learning_rate=0.05, max_depth=5,
+                                subsample=0.9, colsample_bytree=0.9,
                                 random_state=42, n_jobs=24),
         "voting": VotingRegressor(estimators=[
             ("gbm", GradientBoostingRegressor(n_estimators=350, learning_rate=0.05,
                                               max_depth=3, random_state=42)),
-            ("xgb", XGBRegressor(n_estimators=800, learning_rate=0.03, max_depth=7,
-                                 subsample=0.85, colsample_bytree=0.85,
+            ("xgb", XGBRegressor(n_estimators=450, learning_rate=0.05, max_depth=5,
+                                 subsample=0.9, colsample_bytree=0.9,
                                  random_state=42, n_jobs=24)),
-            ("et", ExtraTreesRegressor(n_estimators=400, max_depth=None, min_samples_leaf=1,
+            ("et", ExtraTreesRegressor(n_estimators=600, max_depth=20, min_samples_leaf=1,
                                        n_jobs=-1, random_state=42)),
         ]),
     }
