@@ -42,6 +42,8 @@ on request.
 | `nb19_m10_depth_ablation.py` | Physical feature family with and without depth, depth alone, coordinates alone, and a depth-recorded flag |
 | `nb19_m23_p3_ablation_lofo_catboost.py` | Leave-one-family-out feature sets and a CatBoost repeat of the feature-family ablation |
 | `nb19_m25_p3_derived.py` | Feature-family summaries pooled per sample, per-state errors, paired tests and protocol-weighted ranks |
+| `nb19_m26_p4_leaderboard_sweep.py` | Cross-stage deployment leaderboard (seven candidates) and the protocol-weight sweep over all 231 weightings under rank, relative-RMSE and min–max scoring, per XGBoost thread setting |
+| `nb19_m27_p4_xgb_thread_sensitivity.py` | Protocol means of the four XGBoost-containing leaderboard candidates at 24, 12, 8, 4 and 1 threads (input to nb19_m26) |
 | `run_nb13_v3.py` | NB13: split, group-aware and conformalized-quantile conformal prediction under the three protocols (the producer of the NB13 tables) |
 | `nb19_p6_common.py` | Shared loader: executes run_nb13_v3.py's definitions so the scripts below use NB13's own model |
 | `nb19_m4_run.py` | Non-conformal uncertainty baselines (quantile regression, random-forest spread, bootstrap ensemble, Gaussian process) and bootstrap confidence intervals on the NB13 results |
