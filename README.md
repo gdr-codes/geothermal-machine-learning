@@ -18,8 +18,11 @@ model artefacts are not published here.
 | `11_other_ensemble` | Heterogeneous ensembles: voting, stacking, bagging, boosting |
 | `12_ablation_feature_families` | Feature-family ablation |
 | `13_uncertainty_conformal` | Conformal prediction intervals |
+| `14_facies_cluster_modeling` | Unsupervised facies discovery and cluster-conditioned models (coming soon) |
+| `15_external_transfer` | External transfer evaluation (coming soon) |
 | `15_shap_interpretability` | SHAP feature attribution |
 | `16_validation_diagnostics` | Validation diagnostics and significance testing |
+| `17_comprehensive_enhancements` | Robustness and diagnostic extensions (coming soon) |
 | `18_submission_qa` | Submission quality assurance |
 
 ## Producer scripts (`scripts/`)
