@@ -18,11 +18,8 @@ model artefacts are not published here.
 | `11_other_ensemble` | Heterogeneous ensembles: voting, stacking, bagging, boosting |
 | `12_ablation_feature_families` | Feature-family ablation |
 | `13_uncertainty_conformal` | Conformal prediction intervals |
-| `14_facies_cluster_modeling` | Unsupervised facies discovery and cluster-conditioned models |
-| `15_external_transfer` | External transfer evaluation |
 | `15_shap_interpretability` | SHAP feature attribution |
 | `16_validation_diagnostics` | Validation diagnostics and significance testing |
-| `17_comprehensive_enhancements` | Robustness and diagnostic extensions |
 | `18_submission_qa` | Submission quality assurance |
 
 ## Producer scripts (`scripts/`)
@@ -79,7 +76,7 @@ identically to eight decimal places.
 
 XGBoost results depend on its thread count; the other models do not. The published results were
 produced with XGBoost using all 24 cores of the original machine, so the code pins `n_jobs=24`
-for XGBoost (NB13 and NB14 keep their original `n_jobs=4`). This removes the main source of
+for XGBoost. This removes the main source of
 run-to-run variation; a different CPU or XGBoost version can still shift XGBoost results slightly,
 and reproduction has not been tested on another machine.
 
